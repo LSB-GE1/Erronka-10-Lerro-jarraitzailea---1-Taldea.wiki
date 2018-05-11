@@ -1,6 +1,13 @@
 # 10 Erronka
 
-## EGIN BEHARREKOA
+Mantenu Elektroniko Goi Zikloko 1. kurtsoko 1. Taldeko erronka hau aurrera eraman ahal izateko IDEAL metododologia erabiliko da. 
+* I: Identifikatu
+* D: Definitu
+* E: Esploratu
+* A: Aritu
+* L: Lorpena
+
+## IDENTIFIKATU
 ### Zer eskatzen da? Zer egin behar da?
 - Lerro jarraitzaile baten prototipoa (FPGA)
 - Funtzio extrak aztertu
